@@ -1,0 +1,16 @@
+# --- Backend API ---
+fastapi
+uvicorn
+pydantic
+
+# --- Machine Learning & Data ---
+pandas
+numpy
+transformers
+torch
+huggingface_hub
+fsspec
+
+# --- Frontend (MVP) ---
+streamlit
+requests

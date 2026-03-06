@@ -1,0 +1,300 @@
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:Task5_API:Incoming request for Product ID: 6
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:Task5_API:Incoming request for Product ID: 8
+ERROR:Task5_API:Product 8 not found.
+INFO:Task5_API:Incoming request for Product ID: B00006L9LC
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:Task5_API:Incoming request for Product ID: B00006L9LC
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:Task5_API:Incoming request for Product ID: B00006L9LC
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:Task5_API:Incoming request for Product ID: B00006L9LC
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:Task5_API:Incoming request for Product ID: 7
+ERROR:Task5_API:Product 7 not found.
+INFO:Task5_API:Incoming request for Product ID: B00006L9LC
+INFO:Task5_API:Incoming request for Product ID: 9
+ERROR:Task5_API:Product 9 not found.
+INFO:Task5_API:Incoming request for Product ID: B00006L9LC
+INFO:Task5_API:Returning CACHED result for B00006L9LC
+INFO:Task5_API:Incoming request for Product ID: 0
+ERROR:Task5_API:Product 0 not found.
+INFO:Task5_API:Incoming request for Product ID: B00006L6LC
+ERROR:Task5_API:Product B00006L6LC not found.
+INFO:Task5_API:Incoming request for Product ID: B00003L6LC
+ERROR:Task5_API:Product B00003L6LC not found.
+INFO:Task5_API:Incoming request for Product ID: B00003L6LC
+ERROR:Task5_API:Product B00003L6LC not found.
+INFO:Task5_API:Incoming request for Product ID: B00006L9LC
+INFO:Task5_API:Returning CACHED result for B00006L9LC
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:Task5_API:Incoming request for Product ID: BOOOO6L9LC
+ERROR:Task5_API:Product BOOOO6L9LC not found.
+INFO:Task5_API:Incoming request for Product ID: B00006L9LC
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:Task5_API:Incoming request for Product ID: B00006L9LC
+INFO:Task5_API:Incoming request for Product ID: B00006L9LC
+INFO:Task5_API:Returning CACHED result for B00006L9LC
+INFO:Task5_API:Incoming request for Product ID: B00006L9LC
+INFO:Task5_API:Returning CACHED result for B00006L9LC
+INFO:Task5_API:Incoming request for Product ID: 5
+ERROR:Task5_API:Product 5 not found.
+INFO:Task5_API:Incoming request for Product ID: B00006L9LC
+INFO:Task5_API:Returning CACHED result for B00006L9LC
+INFO:Task5_API:Incoming request for Product ID: B00006L9LC
+INFO:Task5_API:Returning CACHED result for B00006L9LC
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+INFO:Task5_API:Incoming request for Product ID: j
+INFO:Task5_API:Incoming request for Product ID: B00006L9LC
+INFO:Task5_API:Incoming request for Product ID: B00006L9LC
+INFO:Task5_API:Incoming request for Product ID: B00006L9LC
+INFO:Task5_API:Incoming request for Product ID: kk
+INFO:Task5_API:Incoming request for Product ID: jj
+2026-03-06 02:13:51,454 | INFO | Downloading dataset... please wait
+2026-03-06 02:13:51,810 | INFO | HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+2026-03-06 02:13:52,164 | INFO | HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-03-06 02:13:52,468 | INFO | HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 02:13:52,750 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+2026-03-06 02:13:52,900 | INFO | Dataset loaded successfully. Total rows: 4915
+2026-03-06 02:15:04,252 | INFO | Incoming request for Product ID: B08N5WRWNW
+2026-03-06 02:15:19,001 | INFO | Analysis completed successfully
+2026-03-06 02:16:04,266 | INFO | Incoming request for Product ID: B0863TXGM3
+2026-03-06 02:16:25,906 | INFO | Analysis completed successfully
+2026-03-06 02:18:47,179 | INFO | Incoming request for Product ID: hemanth
+2026-03-06 02:19:00,214 | INFO | Incoming request for Product ID: B0863TXGM3
+2026-03-06 02:19:00,214 | INFO | Returning cached result
+2026-03-06 09:24:21,970 | INFO | Downloading dataset... please wait
+2026-03-06 09:24:22,327 | INFO | HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+2026-03-06 09:24:22,634 | INFO | HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-03-06 09:24:22,945 | INFO | HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 09:24:23,044 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+2026-03-06 09:24:23,700 | INFO | Dataset loaded successfully. Total rows: 4915
+2026-03-06 09:24:57,039 | INFO | Incoming request for Product ID: asdfghjkl;
+2026-03-06 09:27:54,055 | INFO | Incoming request for Product ID: asdfghjk
+2026-03-06 09:28:20,575 | INFO | Incoming request for Product ID: PRD-7842X
+2026-03-06 09:28:41,697 | INFO | Incoming request for Product ID: B00006L9LC
+2026-03-06 09:28:58,002 | INFO | Analysis completed successfully
+2026-03-06 09:29:10,859 | INFO | Incoming request for Product ID: B00006L9LC
+2026-03-06 09:29:10,859 | INFO | Returning cached result
+2026-03-06 09:39:46,095 | INFO | Incoming request for Product ID: B0863TXGM3
+2026-03-06 09:40:08,252 | INFO | Analysis completed successfully
+2026-03-06 09:40:21,413 | INFO | Incoming request for Product ID: B0863TXGM3
+2026-03-06 09:40:21,413 | INFO | Returning cached result
+2026-03-06 09:54:18,229 | INFO | Downloading dataset... please wait
+2026-03-06 09:54:18,572 | INFO | HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+2026-03-06 09:54:18,880 | INFO | HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-03-06 09:54:19,187 | INFO | HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 09:54:19,206 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+2026-03-06 09:54:19,637 | INFO | Dataset loaded successfully. Total rows: 4915
+2026-03-06 10:06:11,241 | INFO | Downloading REAL Amazon dataset... please wait
+2026-03-06 10:07:02,854 | INFO | Downloading REAL Amazon dataset... please wait
+2026-03-06 10:07:03,965 | ERROR | `trust_remote_code` is not supported anymore.
+Please check that the Hugging Face dataset 'McAuley-Lab/Amazon-Reviews-2023' isn't based on a loading script and remove `trust_remote_code`.
+If the dataset is based on a loading script, please ask the dataset author to remove it and convert it to a standard format like Parquet.
+2026-03-06 10:07:04,238 | INFO | HTTP Request: HEAD https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 10:07:04,339 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/McAuley-Lab/Amazon-Reviews-2023/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/README.md "HTTP/1.1 200 OK"
+2026-03-06 10:07:04,442 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/McAuley-Lab/Amazon-Reviews-2023/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/README.md "HTTP/1.1 200 OK"
+2026-03-06 10:07:04,757 | INFO | HTTP Request: HEAD https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/resolve/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/Amazon-Reviews-2023.py "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 10:07:04,852 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/datasets/McAuley-Lab/Amazon-Reviews-2023/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/Amazon-Reviews-2023.py "HTTP/1.1 200 OK"
+2026-03-06 10:07:04,957 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/McAuley-Lab/Amazon-Reviews-2023/2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e/Amazon-Reviews-2023.py "HTTP/1.1 200 OK"
+2026-03-06 10:07:04,961 | ERROR | Dataset loading failed: Dataset scripts are no longer supported, but found Amazon-Reviews-2023.py
+2026-03-06 10:08:49,455 | INFO | Downloading dataset... please wait
+2026-03-06 10:08:49,767 | INFO | HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+2026-03-06 10:08:50,020 | INFO | HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-03-06 10:08:50,282 | INFO | HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 10:08:50,327 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+2026-03-06 10:08:50,858 | INFO | Dataset loaded successfully. Total rows: 4915
+2026-03-06 10:09:30,568 | INFO | Incoming request for Product ID: B09G9FPHY6
+2026-03-06 10:09:46,323 | INFO | Analysis completed successfully
+2026-03-06 10:13:06,008 | INFO | Downloading dataset... please wait
+2026-03-06 10:13:06,336 | INFO | HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+2026-03-06 10:13:06,638 | INFO | HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-03-06 10:13:06,949 | INFO | HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 10:13:06,982 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+2026-03-06 10:13:07,468 | INFO | Dataset loaded successfully. Total rows: 4915
+2026-03-06 10:13:46,241 | INFO | Downloading dataset... please wait
+2026-03-06 10:13:46,535 | INFO | HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+2026-03-06 10:13:46,893 | INFO | HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-03-06 10:13:47,194 | INFO | HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 10:13:47,298 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+2026-03-06 10:13:48,176 | INFO | Dataset loaded successfully. Total rows: 4915
+2026-03-06 10:13:54,176 | INFO | Incoming request for Product ID: b
+2026-03-06 10:14:49,298 | INFO | Downloading dataset... please wait
+2026-03-06 10:14:49,562 | INFO | HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+2026-03-06 10:14:49,863 | INFO | HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-03-06 10:14:50,168 | INFO | HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 10:14:50,188 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+2026-03-06 10:14:50,677 | INFO | Dataset loaded successfully. Total rows: 4915
+2026-03-06 10:15:06,414 | INFO | Downloading dataset... please wait
+2026-03-06 10:15:06,766 | INFO | HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+2026-03-06 10:15:07,068 | INFO | HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-03-06 10:15:07,375 | INFO | HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 10:15:07,478 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+2026-03-06 10:15:08,050 | INFO | Dataset loaded successfully. Total rows: 4915
+2026-03-06 10:15:14,978 | INFO | Incoming request for Product ID: B00006L9L
+2026-03-06 10:15:19,655 | INFO | Incoming request for Product ID: B0006L9L
+2026-03-06 10:15:50,953 | INFO | Incoming request for Product ID: B00006L9LC
+2026-03-06 10:16:12,570 | INFO | Analysis completed successfully
+2026-03-06 10:16:41,556 | INFO | Downloading dataset... please wait
+2026-03-06 10:16:41,890 | INFO | HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+2026-03-06 10:16:42,198 | INFO | HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-03-06 10:16:42,814 | INFO | HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 10:16:42,925 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+2026-03-06 10:16:43,695 | INFO | Dataset loaded successfully. Total rows: 4915
+2026-03-06 10:16:56,573 | INFO | Incoming request for Product ID: B0863TXGM3
+2026-03-06 10:17:12,964 | INFO | Analysis completed successfully
+2026-03-06 10:20:50,225 | INFO | Downloading dataset... please wait
+2026-03-06 10:20:50,524 | INFO | HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+2026-03-06 10:20:50,832 | INFO | HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-03-06 10:20:51,140 | INFO | HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 10:20:51,250 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+2026-03-06 10:20:51,657 | INFO | Dataset loaded successfully. Total rows: 4915
+2026-03-06 10:21:18,245 | INFO | Downloading dataset... please wait
+2026-03-06 10:21:18,689 | INFO | HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+2026-03-06 10:21:19,093 | INFO | HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-03-06 10:21:19,401 | INFO | HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 10:21:19,511 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+2026-03-06 10:21:20,032 | INFO | Dataset loaded successfully. Total rows: 4915
+2026-03-06 10:21:20,103 | INFO | Incoming request for Product ID: B00006L9LC
+2026-03-06 10:21:43,272 | INFO | Analysis completed successfully
+2026-03-06 10:21:55,898 | INFO | Incoming request for Product ID: B0863TXGM3
+2026-03-06 10:22:11,166 | INFO | Analysis completed successfully
+2026-03-06 10:22:39,476 | INFO | Incoming request for Product ID: B09G9FPHY6
+2026-03-06 10:22:54,333 | INFO | Analysis completed successfully
+2026-03-06 10:25:11,925 | INFO | Downloading dataset... please wait
+2026-03-06 10:25:12,471 | INFO | HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+2026-03-06 10:25:12,779 | INFO | HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-03-06 10:25:13,084 | INFO | HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 10:25:13,116 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+2026-03-06 10:25:14,422 | INFO | Dataset loaded successfully. Total rows: 4915
+2026-03-06 10:25:32,253 | INFO | Incoming request for Product ID: B00006L9LC
+2026-03-06 10:25:41,637 | INFO | Incoming request for Product ID: B00006L9LC
+2026-03-06 10:25:57,065 | INFO | Analysis completed successfully
+2026-03-06 10:26:06,286 | INFO | Analysis completed successfully
+2026-03-06 10:27:22,383 | INFO | Downloading dataset... please wait
+2026-03-06 10:27:22,641 | INFO | HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+2026-03-06 10:27:22,870 | INFO | HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-03-06 10:27:23,102 | INFO | HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 10:27:23,123 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+2026-03-06 10:27:23,494 | INFO | Dataset loaded successfully. Total rows: 4915
+2026-03-06 10:27:35,345 | INFO | Incoming request for Product ID: B08N5WRWNW
+2026-03-06 10:27:50,453 | INFO | Analysis completed successfully
+2026-03-06 10:28:19,399 | INFO | Incoming request for Product ID: B0863TXGM3
+2026-03-06 10:28:32,187 | INFO | Analysis completed successfully
+2026-03-06 10:28:45,842 | INFO | Downloading dataset... please wait
+2026-03-06 10:28:46,187 | INFO | HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis "HTTP/1.1 200 OK"
+2026-03-06 10:28:46,493 | INFO | HTTP Request: GET https://huggingface.co/api/datasets/hugginglearners/amazon-reviews-sentiment-analysis/tree/main?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-03-06 10:28:46,802 | INFO | HTTP Request: GET https://huggingface.co/datasets/hugginglearners/amazon-reviews-sentiment-analysis/resolve/main/amazon_reviews.csv "HTTP/1.1 307 Temporary Redirect"
+2026-03-06 10:28:46,821 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/datasets/hugginglearners/amazon-reviews-sentiment-analysis/690013762dc84b05fec7079d1b43d15779f60f28/amazon_reviews.csv?%2Fdatasets%2Fhugginglearners%2Famazon-reviews-sentiment-analysis%2Fresolve%2Fmain%2Famazon_reviews.csv=&etag=%227c156e92575f7264164b587e00ab308615e7488c%22 "HTTP/1.1 206 Partial Content"
+2026-03-06 10:28:47,487 | INFO | Dataset loaded successfully. Total rows: 4915
+2026-03-06 10:28:50,905 | INFO | Incoming request for Product ID: B0863TXGM3
+2026-03-06 10:29:07,359 | INFO | Analysis completed successfully
